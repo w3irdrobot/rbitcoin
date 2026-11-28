@@ -1,8 +1,8 @@
 {
   "new_base": "b86a1800e3117db21ef89e518bf66d647907f524",
   "new_skip": 0,
-  "old_index": 19407,
-  "old_name": "crates/rbitcoin-query/src/lib.rs:2903:9: replace Query::fence_tip_height -> Option<u32> with None",
+  "old_index": 20072,
+  "old_name": "crates/rbitcoin-query/src/batch_parents.rs:1196:5: replace union_vouts -> Vec<u32> with vec![0]",
   "new_cap_used": false,
   "run_id": "46125928517",
   "new_len": 0,
