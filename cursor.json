@@ -1,14 +1,14 @@
 {
   "new_base": "b86a1800e3117db21ef89e518bf66d647907f524",
   "new_skip": 0,
-  "old_index": 23713,
-  "old_name": "crates/rbitcoin-rpc/src/methods/mod.rs:863:9: delete match arm \"waitforblockheight\" in dispatch_inner",
+  "old_index": 25253,
+  "old_name": "crates/rbitcoin-store/src/address_head.rs:420:35: replace - with + in insert_fk_into_page_buf",
   "new_cap_used": false,
-  "run_id": "46386719266",
+  "run_id": "46693942162",
   "new_len": 0,
   "old_len": 37032,
   "new_remaining": 0,
-  "old_remaining": 35897,
+  "old_remaining": 35492,
   "completed_new": 0,
-  "completed_old": 1135
+  "completed_old": 1540
 }
