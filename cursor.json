@@ -1,14 +1,14 @@
 {
   "new_base": "b86a1800e3117db21ef89e518bf66d647907f524",
   "new_skip": 0,
-  "old_index": 25940,
-  "old_name": "crates/rbitcoin-store/src/bdz.rs:878:30: replace * with / in unpack_g_at",
+  "old_index": 26595,
+  "old_name": "crates/rbitcoin-store/src/block_queue.rs:61:9: replace QueuedBody::charge -> u64 with 0",
   "new_cap_used": false,
-  "run_id": "46693942162",
+  "run_id": "46981156881",
   "new_len": 0,
   "old_len": 37032,
   "new_remaining": 0,
-  "old_remaining": 36345,
+  "old_remaining": 36377,
   "completed_new": 0,
-  "completed_old": 687
+  "completed_old": 655
 }
