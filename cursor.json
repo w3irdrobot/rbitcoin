@@ -1,14 +1,14 @@
 {
   "new_base": "b86a1800e3117db21ef89e518bf66d647907f524",
   "new_skip": 0,
-  "old_index": 28548,
-  "old_name": "crates/rbitcoin-store/src/file.rs:1513:15: replace == with != in try_punch_hole",
+  "old_index": 29474,
+  "old_name": "crates/rbitcoin-store/src/index_build_uring.rs:74:9: replace IndexWindow::outs -> Option<&[OutputRecord]> with None",
   "new_cap_used": false,
-  "run_id": "47243901714",
+  "run_id": "47499249273",
   "new_len": 0,
   "old_len": 37032,
   "new_remaining": 0,
-  "old_remaining": 36315,
+  "old_remaining": 36106,
   "completed_new": 0,
-  "completed_old": 717
+  "completed_old": 926
 }
