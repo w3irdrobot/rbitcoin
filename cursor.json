@@ -1,14 +1,14 @@
 {
   "new_base": "b86a1800e3117db21ef89e518bf66d647907f524",
   "new_skip": 0,
-  "old_index": 33674,
-  "old_name": "crates/rbitcoin-store/src/store.rs:1085:9: replace Store::set_datadir_hdd with ()",
+  "old_index": 34342,
+  "old_name": "crates/rbitcoin-store/src/tx_table/mod.rs:475:13: replace += with *= in OutputRecord::decode_at_secret",
   "new_cap_used": false,
   "run_id": "48048302944",
   "new_len": 0,
   "old_len": 37032,
   "new_remaining": 0,
-  "old_remaining": 36169,
+  "old_remaining": 36364,
   "completed_new": 0,
-  "completed_old": 863
+  "completed_old": 668
 }
