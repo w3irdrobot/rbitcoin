@@ -1,14 +1,14 @@
 {
   "new_base": "b86a1800e3117db21ef89e518bf66d647907f524",
   "new_skip": 0,
-  "old_index": 32811,
-  "old_name": "crates/rbitcoin-store/src/spend_durable.rs:32:9: replace SpendDurable::annotated_through -> u32 with 0",
+  "old_index": 33674,
+  "old_name": "crates/rbitcoin-store/src/store.rs:1085:9: replace Store::set_datadir_hdd with ()",
   "new_cap_used": false,
-  "run_id": "47785252489",
+  "run_id": "48048302944",
   "new_len": 0,
   "old_len": 37032,
   "new_remaining": 0,
-  "old_remaining": 36130,
+  "old_remaining": 36169,
   "completed_new": 0,
-  "completed_old": 902
+  "completed_old": 863
 }
