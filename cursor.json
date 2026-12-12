@@ -1,14 +1,14 @@
 {
   "new_base": "b86a1800e3117db21ef89e518bf66d647907f524",
   "new_skip": 0,
-  "old_index": 1890,
-  "old_name": "crates/rbitcoin-consensus/src/script/classify.rs:28:5: replace is_anyone_can_spend -> bool with true",
+  "old_index": 4335,
+  "old_name": "crates/rbitcoin-ibd/src/ibd/assign.rs:454:36: replace % with / in assign_reorg_need",
   "new_cap_used": false,
   "run_id": "48989331798",
   "new_len": 0,
   "old_len": 37032,
   "new_remaining": 0,
-  "old_remaining": 34807,
+  "old_remaining": 34587,
   "completed_new": 0,
-  "completed_old": 2225
+  "completed_old": 2445
 }
