@@ -4829,3 +4829,41 @@ MISSED   crates/rbitcoin-ibd/src/ibd/dial.rs:21:66: replace * with + in 1s build
 MISSED   crates/rbitcoin-ibd/src/ibd/dial.rs:25:67: replace * with + in 1s build + 11s test
 MISSED   crates/rbitcoin-ibd/src/ibd/dial.rs:109:62: replace > with >= in relative_slow_pick in 1s build + 11s test
 MISSED   crates/rbitcoin-ibd/src/ibd/dial.rs:114:36: replace < with == in relative_slow_pick in 1s build + 12s test
+# 49118017635 2 b86a1800e3117db21ef89e518bf66d647907f524
+MISSED   crates/rbitcoin-ibd/src/ibd/dial.rs:114:36: replace < with > in relative_slow_pick in 75s build + 52s test
+MISSED   crates/rbitcoin-ibd/src/ibd/dial.rs:114:36: replace < with <= in relative_slow_pick in 3s build + 51s test
+MISSED   crates/rbitcoin-ibd/src/ibd/dial.rs:115:44: replace && with || in relative_slow_pick in 3s build + 51s test
+MISSED   crates/rbitcoin-ibd/src/ibd/dial.rs:115:57: replace < with <= in relative_slow_pick in 3s build + 52s test
+MISSED   crates/rbitcoin-ibd/src/ibd/dial.rs:192:36: replace < with <= in global_first_block_ms in 3s build + 51s test
+MISSED   crates/rbitcoin-ibd/src/ibd/dial.rs:285:19: replace || with && in dial_batch in 3s build + 51s test
+MISSED   crates/rbitcoin-ibd/src/ibd/dial.rs:565:18: replace > with >= in dial_blocked_addrs in 3s build + 51s test
+MISSED   crates/rbitcoin-ibd/src/ibd/dial.rs:742:21: replace || with && in disconnect_stalled_block_peers_at in 3s build + 51s test
+MISSED   crates/rbitcoin-ibd/src/ibd/dial.rs:882:22: replace < with == in disconnect_relative_slow_block_peers_at in 3s build + 51s test
+MISSED   crates/rbitcoin-ibd/src/ibd/dial.rs:882:22: replace < with <= in disconnect_relative_slow_block_peers_at in 3s build + 51s test
+MISSED   crates/rbitcoin-ibd/src/ibd/dial.rs:892:55: replace && with || in disconnect_relative_slow_block_peers_at in 3s build + 51s test
+MISSED   crates/rbitcoin-ibd/src/ibd/dial.rs:900:29: replace == with != in disconnect_relative_slow_block_peers_at in 3s build + 51s test
+MISSED   crates/rbitcoin-ibd/src/ibd/dial.rs:905:27: replace > with == in disconnect_relative_slow_block_peers_at in 3s build + 51s test
+MISSED   crates/rbitcoin-ibd/src/ibd/dial.rs:916:53: replace == with != in disconnect_relative_slow_block_peers_at in 3s build + 51s test
+MISSED   crates/rbitcoin-ibd/src/ibd/events/mod.rs:1230:12: replace += with *= in tally_learned_addr in 68s build + 51s test
+MISSED   crates/rbitcoin-ibd/src/ibd/events/mod.rs:1236:14: replace > with == in log_learned_addrs in 3s build + 51s test
+MISSED   crates/rbitcoin-ibd/src/ibd/events/mod.rs:1751:47: replace + with * in log_time_too_new_wait in 3s build + 51s test
+MISSED   crates/rbitcoin-ibd/src/ibd/events/mod.rs:1752:15: replace || with && in log_time_too_new_wait in 3s build + 51s test
+MISSED   crates/rbitcoin-ibd/src/ibd/events/mod.rs:1752:10: replace <= with > in log_time_too_new_wait in 3s build + 51s test
+MISSED   crates/rbitcoin-ibd/src/ibd/events/mod.rs:1837:47: replace + with * in log_consensus_invalid in 3s build + 52s test
+MISSED   crates/rbitcoin-ibd/src/ibd/events/mod.rs:1838:15: replace || with && in log_consensus_invalid in 3s build + 51s test
+MISSED   crates/rbitcoin-ibd/src/ibd/events/mod.rs:1838:10: replace <= with > in log_consensus_invalid in 3s build + 51s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:601:41: delete ! in log_status in 3s build + 51s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:759:37: replace > with >= in probe_unprobed_peer in 3s build + 51s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:1209:9: delete field work from struct WalkTip expression in cut_back_to in 1s build + 11s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:1210:9: delete field header from struct WalkTip expression in cut_back_to in 1s build + 12s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:1211:9: delete field times from struct WalkTip expression in cut_back_to in 1s build + 12s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:1212:9: delete field diff from struct WalkTip expression in cut_back_to in 1s build + 11s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:1214:9: delete field milestone_prev from struct WalkTip expression in cut_back_to in 1s build + 12s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:1215:9: delete field milestone_header from struct WalkTip expression in cut_back_to in 1s build + 12s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:974:21: replace > with == in header_ask_due in 1s build + 11s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:1209:9: delete field work from struct WalkTip expression in cut_back_to in 1s build + 12s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:1210:9: delete field header from struct WalkTip expression in cut_back_to in 1s build + 11s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:1211:9: delete field times from struct WalkTip expression in cut_back_to in 1s build + 11s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:1212:9: delete field diff from struct WalkTip expression in cut_back_to in 1s build + 12s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:1214:9: delete field milestone_prev from struct WalkTip expression in cut_back_to in 1s build + 12s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:1215:9: delete field milestone_header from struct WalkTip expression in cut_back_to in 1s build + 11s test
