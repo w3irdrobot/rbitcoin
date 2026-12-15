@@ -1,14 +1,14 @@
 {
   "new_base": "b86a1800e3117db21ef89e518bf66d647907f524",
   "new_skip": 0,
-  "old_index": 7524,
-  "old_name": "crates/rbitcoin-ibd/src/ibd/progress.rs:64:5: replace format_progress_line -> String with String::new()",
+  "old_index": 8389,
+  "old_name": "crates/rbitcoin-log/src/progress.rs:31:9: replace Entry::snapshot -> Snapshot with Default::default()",
   "new_cap_used": false,
-  "run_id": "49314903258",
+  "run_id": "49632286855",
   "new_len": 0,
   "old_len": 37032,
   "new_remaining": 0,
-  "old_remaining": 36500,
+  "old_remaining": 36167,
   "completed_new": 0,
-  "completed_old": 532
+  "completed_old": 865
 }
