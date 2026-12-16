@@ -5244,3 +5244,19 @@ MISSED   crates/rbitcoin-net/src/chain.rs:2813:34: replace == with != in ChainHu
 MISSED   crates/rbitcoin-net/src/chain.rs:3165:28: replace && with || in ChainHub::invalidate_block_inner in 6s build + 44s test
 MISSED   crates/rbitcoin-net/src/chain.rs:3919:12: delete ! in ChainHub::finish_branch_reorg in 3s build + 19s test
 MISSED   crates/rbitcoin-net/src/chain.rs:4202:9: replace ChainHub::wait_tip_stable_for_rpc with () in 4s build + 19s test
+# 49790798276 2 b86a1800e3117db21ef89e518bf66d647907f524
+MISSED   crates/rbitcoin-net/src/chain.rs:4709:20: replace < with <= in ChainHub::disconnect_harvest_in_commit in 105s build + 54s test
+MISSED   crates/rbitcoin-net/src/chain.rs:4767:9: replace ChainHub::reset_side_branch_walks with () in 7s build + 54s test
+MISSED   crates/rbitcoin-net/src/chain.rs:4772:9: replace ChainHub::side_branch_walks -> u64 with 1 in 7s build + 53s test
+MISSED   crates/rbitcoin-net/src/chain.rs:4787:9: replace ChainHub::take_min_diff_walk_steps -> u64 with 0 in 6s build + 53s test
+MISSED   crates/rbitcoin-net/src/chain.rs:4787:9: replace ChainHub::take_min_diff_walk_steps -> u64 with 1 in 6s build + 53s test
+MISSED   crates/rbitcoin-net/src/chain.rs:4797:9: replace ChainHub::take_path_work_steps -> u64 with 1 in 7s build + 53s test
+MISSED   crates/rbitcoin-net/src/chain.rs:4802:9: replace ChainHub::note_stored_header_lookup with () in 6s build + 53s test
+MISSED   crates/rbitcoin-net/src/chain.rs:4807:9: replace ChainHub::take_stored_header_lookups -> u64 with 0 in 7s build + 53s test
+MISSED   crates/rbitcoin-net/src/chain.rs:4807:9: replace ChainHub::take_stored_header_lookups -> u64 with 1 in 6s build + 53s test
+MISSED   crates/rbitcoin-net/src/codec.rs:38:52: replace + with * in 106s build + 53s test
+MISSED   crates/rbitcoin-net/src/codec.rs:38:48: replace + with - in 6s build + 54s test
+MISSED   crates/rbitcoin-net/src/codec.rs:38:43: replace + with * in 6s build + 54s test
+MISSED   crates/rbitcoin-net/src/codec.rs:38:74: replace * with + in 6s build + 53s test
+MISSED   crates/rbitcoin-net/src/codec.rs:38:74: replace * with / in 7s build + 52s test
+MISSED   crates/rbitcoin-net/src/compact.rs:161:40: replace && with || in cmpct_init_data_ok in 4s build + 27s test
