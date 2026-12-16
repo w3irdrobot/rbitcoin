@@ -1,14 +1,14 @@
 {
   "new_base": "b86a1800e3117db21ef89e518bf66d647907f524",
   "new_skip": 0,
-  "old_index": 8389,
-  "old_name": "crates/rbitcoin-log/src/progress.rs:31:9: replace Entry::snapshot -> Snapshot with Default::default()",
+  "old_index": 10459,
+  "old_name": "crates/rbitcoin-net/src/cache.rs:183:55: replace != with == in BlockCache::headers_after_locator",
   "new_cap_used": false,
   "run_id": "49632286855",
   "new_len": 0,
   "old_len": 37032,
   "new_remaining": 0,
-  "old_remaining": 36167,
+  "old_remaining": 34962,
   "completed_new": 0,
-  "completed_old": 865
+  "completed_old": 2070
 }

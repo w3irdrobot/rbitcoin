@@ -5161,3 +5161,67 @@ MISSED   crates/rbitcoin-log/src/api_log.rs:210:13: replace && with || in redact
 MISSED   crates/rbitcoin-log/src/api_log.rs:210:23: replace < with <= in redact_quoted_hex64 in 0s build + 0s test
 MISSED   crates/rbitcoin-log/src/api_log.rs:210:18: replace + with * in redact_quoted_hex64 in 0s build + 0s test
 MISSED   crates/rbitcoin-log/src/api_log.rs:215:15: replace += with *= in redact_quoted_hex64 in 0s build + 0s test
+# 49632286855 2 b86a1800e3117db21ef89e518bf66d647907f524
+MISSED   crates/rbitcoin-mempool/src/accept.rs:87:9: replace UtxoProvider::utxo_view_stamp -> Option<u64> with None in 82s build + 65s test
+MISSED   crates/rbitcoin-mempool/src/accept.rs:87:9: replace UtxoProvider::utxo_view_stamp -> Option<u64> with Some(1) in 8s build + 66s test
+MISSED   crates/rbitcoin-mempool/src/accept.rs:306:7: replace && with || in is_trust_tx_fault in 9s build + 66s test
+MISSED   crates/rbitcoin-mempool/src/accept.rs:319:18: delete ! in trust_script_reason in 8s build + 67s test
+MISSED   crates/rbitcoin-mempool/src/accept.rs:548:16: replace > with >= in SiblingEviction::for_package in 9s build + 67s test
+MISSED   crates/rbitcoin-mempool/src/accept.rs:668:9: replace ActiveMempool::take_failed_evictions -> Vec<Txid> with vec![] in 11s build + 66s test
+MISSED   crates/rbitcoin-mempool/src/accept.rs:673:9: replace ActiveMempool::take_undone_replacements -> Vec<Transaction> with vec![] in 12s build + 66s test
+MISSED   crates/rbitcoin-mempool/src/accept.rs:746:23: replace match guard Self::unreadable_sidecar(&e) with true in ActiveMempool::open_with_limit_persist in 10s build + 66s test
+MISSED   crates/rbitcoin-mempool/src/accept.rs:858:44: replace || with && in ActiveMempool::unlink_marked_from in 9s build + 66s test
+MISSED   crates/rbitcoin-mempool/src/accept.rs:918:17: replace > with == in ActiveMempool::note_evicted_feerate in 8s build + 66s test
+MISSED   crates/rbitcoin-mempool/src/accept.rs:918:17: replace > with < in ActiveMempool::note_evicted_feerate in 7s build + 65s test
+MISSED   crates/rbitcoin-mempool/src/accept.rs:918:17: replace > with >= in ActiveMempool::note_evicted_feerate in 8s build + 65s test
+MISSED   crates/rbitcoin-mempool/src/accept.rs:1674:18: replace > with >= in ActiveMempool::check_truc in 79s build + 65s test
+MISSED   crates/rbitcoin-mempool/src/accept.rs:1684:47: replace > with >= in ActiveMempool::check_truc in 8s build + 66s test
+MISSED   crates/rbitcoin-mempool/src/accept.rs:1703:52: replace && with || in ActiveMempool::check_truc in 8s build + 66s test
+MISSED   crates/rbitcoin-mempool/src/accept.rs:1985:58: replace > with >= in ActiveMempool::check_package_shape in 9s build + 66s test
+MISSED   crates/rbitcoin-mempool/src/accept.rs:2170:79: replace && with || in ActiveMempool::dust_spender in 7s build + 66s test
+MISSED   crates/rbitcoin-mempool/src/accept.rs:2170:38: replace && with || in ActiveMempool::dust_spender in 8s build + 66s test
+MISSED   crates/rbitcoin-mempool/src/accept.rs:2271:30: replace -= with += in ActiveMempool::ancestor_first_order in 8s build + 65s test
+MISSED   crates/rbitcoin-mempool/src/accept.rs:2271:30: replace -= with /= in ActiveMempool::ancestor_first_order in 8s build + 65s test
+MISSED   crates/rbitcoin-mempool/src/accept.rs:2272:33: replace == with != in ActiveMempool::ancestor_first_order in 7s build + 65s test
+MISSED   crates/rbitcoin-mempool/src/accept.rs:2277:22: replace != with == in ActiveMempool::ancestor_first_order in 8s build + 65s test
+MISSED   crates/rbitcoin-mempool/src/accept.rs:2279:20: delete ! in ActiveMempool::ancestor_first_order in 8s build + 66s test
+MISSED   crates/rbitcoin-mempool/src/accept.rs:2339:24: delete ! in ActiveMempool::restore_victims in 7s build + 66s test
+MISSED   crates/rbitcoin-mempool/src/accept.rs:2452:14: replace > with == in ActiveMempool::remove_live_txids in 7s build + 67s test
+MISSED   crates/rbitcoin-mempool/src/accept.rs:2482:21: delete ! in ActiveMempool::remove_block_txids in 8s build + 67s test
+MISSED   crates/rbitcoin-mempool/src/accept.rs:2511:12: delete ! in ActiveMempool::evict_conflicts_with in 8s build + 66s test
+MISSED   crates/rbitcoin-mempool/src/accept.rs:2572:55: replace match guard policy::dust_vouts(tx).next().is_some() with true in ActiveMempool::accept_failure_record in 8s build + 66s test
+MISSED   crates/rbitcoin-mempool/src/fee_analog.rs:30:24: replace / with % in analog_lookback in 79s build + 65s test
+MISSED   crates/rbitcoin-mempool/src/fee_analog.rs:43:34: replace + with * in lowest_hurdle in 8s build + 66s test
+MISSED   crates/rbitcoin-mempool/src/fee_analog.rs:74:29: replace / with % in lower_median in 8s build + 65s test
+MISSED   crates/rbitcoin-mempool/src/fee_analog.rs:74:24: replace - with + in lower_median in 7s build + 66s test
+MISSED   crates/rbitcoin-mempool/src/fee_analog.rs:74:24: replace - with / in lower_median in 7s build + 65s test
+MISSED   crates/rbitcoin-mempool/src/fee_analog.rs:217:17: replace || with && in log_quantile in 7s build + 65s test
+MISSED   crates/rbitcoin-mempool/src/fee_est.rs:49:17: replace < with <= in flow_bucket_edges in 88s build + 67s test
+MISSED   crates/rbitcoin-mempool/src/fee_est.rs:156:19: replace > with >= in first_bucket_above in 7s build + 65s test
+MISSED   crates/rbitcoin-mempool/src/fee_est.rs:314:52: replace > with >= in published_depth_rate in 8s build + 65s test
+MISSED   crates/rbitcoin-mempool/src/fee_est.rs:392:15: replace || with && in fee_at_target_sat_kvb in 7s build + 65s test
+MISSED   crates/rbitcoin-mempool/src/fee_est.rs:395:15: replace > with == in fee_at_target_sat_kvb in 8s build + 65s test
+MISSED   crates/rbitcoin-mempool/src/fee_est.rs:395:15: replace > with >= in fee_at_target_sat_kvb in 8s build + 66s test
+MISSED   crates/rbitcoin-mempool/src/graph.rs:1019:37: replace != with == in TxGraph::mining_chunks_for_delta in 17s build + 66s test
+MISSED   crates/rbitcoin-mempool/src/linearize.rs:111:57: replace & with | in TxSet::intersection in 82s build + 64s test
+MISSED   crates/rbitcoin-mempool/src/linearize.rs:119:9: replace TxSet::is_empty -> bool with false in 7s build + 65s test
+MISSED   crates/rbitcoin-mempool/src/linearize.rs:139:25: replace * with / in TxSet::iter in 7s build + 65s test
+MISSED   crates/rbitcoin-mempool/src/linearize.rs:228:21: delete match arm Ordering::Greater in DepGraph::linearize in 7s build + 65s test
+MISSED   crates/rbitcoin-mempool/src/linearize.rs:262:40: replace + with * in DepGraph::output_order in 7s build + 65s test
+MISSED   crates/rbitcoin-mempool/src/linearize.rs:281:25: delete match arm Ordering::Greater in DepGraph::output_order in 7s build + 66s test
+MISSED   crates/rbitcoin-mempool/src/linearize.rs:297:21: delete match arm Ordering::Greater in DepGraph::output_order in 8s build + 65s test
+MISSED   crates/rbitcoin-mempool/src/linearize.rs:314:28: replace == with != in DepGraph::post_linearize in 7s build + 65s test
+MISSED   crates/rbitcoin-mempool/src/orphanage.rs:487:16: replace == with != in Orphanage::forget_taken_gen in 15s build + 65s test
+MISSED   crates/rbitcoin-mempool/src/store.rs:650:50: replace * with / in Mempool::live_accept_secs in 86s build + 66s test
+MISSED   crates/rbitcoin-mempool/src/store.rs:767:33: replace + with * in Mempool::testing_set_slot_cap in 7s build + 65s test
+MISSED   crates/rbitcoin-mempool/src/store.rs:767:50: replace * with + in Mempool::testing_set_slot_cap in 8s build + 65s test
+MISSED   crates/rbitcoin-mempool/src/store.rs:767:50: replace * with / in Mempool::testing_set_slot_cap in 8s build + 66s test
+MISSED   crates/rbitcoin-mempool/src/store.rs:825:50: replace * with / in Mempool::set_slot_trust_kept in 7s build + 67s test
+MISSED   crates/rbitcoin-mempool/src/store.rs:834:16: replace > with >= in Mempool::reserve_body in 8s build + 67s test
+MISSED   crates/rbitcoin-net/src/asmap.rs:63:9: replace AsMap::is_empty -> bool with true in 6s build + 45s test
+MISSED   crates/rbitcoin-net/src/asmap.rs:63:9: replace AsMap::is_empty -> bool with false in 6s build + 45s test
+MISSED   crates/rbitcoin-net/src/cache.rs:64:9: replace BlockCache::is_empty -> bool with true in 4s build + 20s test
+MISSED   crates/rbitcoin-net/src/cache.rs:64:9: replace BlockCache::is_empty -> bool with false in 3s build + 20s test
+MISSED   crates/rbitcoin-net/src/cache.rs:107:9: replace BlockCache::clear with () in 3s build + 20s test
+MISSED   crates/rbitcoin-net/src/cache.rs:139:41: replace - with + in BlockCache::push_best in 3s build + 20s test
+MISSED   crates/rbitcoin-net/src/cache.rs:139:41: replace - with / in BlockCache::push_best in 3s build + 20s test
