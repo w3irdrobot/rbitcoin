@@ -1,14 +1,14 @@
 {
   "new_base": "b86a1800e3117db21ef89e518bf66d647907f524",
   "new_skip": 0,
-  "old_index": 11607,
-  "old_name": "crates/rbitcoin-net/src/compact.rs:407:37: replace || with && in finish_with_txids",
+  "old_index": 12083,
+  "old_name": "crates/rbitcoin-net/src/most_work.rs:17:5: replace sum_work -> Result<Work, WorkOverflow> with Ok(Default::default())",
   "new_cap_used": false,
-  "run_id": "49790798276",
+  "run_id": "49993728331",
   "new_len": 0,
   "old_len": 37032,
   "new_remaining": 0,
-  "old_remaining": 36606,
+  "old_remaining": 36556,
   "completed_new": 0,
-  "completed_old": 426
+  "completed_old": 476
 }
