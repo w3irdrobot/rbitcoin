@@ -5420,3 +5420,54 @@ MISSED   crates/rbitcoin-net/src/peer.rs:4186:9: delete match arm NetworkMessage
 MISSED   crates/rbitcoin-net/src/peer.rs:4189:9: delete match arm NetworkMessage::Unknown{..} | NetworkMessage::GetData(_) | NetworkMessage::GetBlockTxn(_) | NetworkMessage::Block(_) | NetworkMessage::CmpctBlock(_) | NetworkMessage::BlockTxn(_) | NetworkMessage::Tx(_) in handle_peer_inventory_msg in 6s build + 20s test
 MISSED   crates/rbitcoin-net/src/peer.rs:4326:19: replace > with == in on_addr_list in 4s build + 20s test
 MISSED   crates/rbitcoin-net/src/peer.rs:4326:19: replace > with >= in on_addr_list in 4s build + 20s test
+# 50235891990 2 b86a1800e3117db21ef89e518bf66d647907f524
+MISSED   crates/rbitcoin-net/src/peer.rs:4532:9: replace && with || in getheaders_apply in 83s build + 50s test
+MISSED   crates/rbitcoin-net/src/peer.rs:4531:9: replace && with || in getheaders_apply in 7s build + 50s test
+MISSED   crates/rbitcoin-net/src/peer.rs:4531:41: replace != with == in getheaders_apply in 6s build + 50s test
+MISSED   crates/rbitcoin-net/src/peer.rs:4533:12: delete ! in getheaders_apply in 6s build + 50s test
+MISSED   crates/rbitcoin-net/src/peer.rs:4550:32: replace > with >= in on_getblocks in 7s build + 50s test
+MISSED   crates/rbitcoin-net/src/peer.rs:4608:20: replace match guard session .is_some_and(|s| s.conn_type == crate::peers::PeerConnType::BlockRelay) with false in serve_getdata_tail in 11s build + 50s test
+MISSED   crates/rbitcoin-net/src/peer.rs:4611:52: replace match guard *inv_type & 0x3fff_ffff == 3 with false in serve_getdata_tail in 12s build + 50s test
+MISSED   crates/rbitcoin-net/src/peer.rs:4611:62: replace & with | in serve_getdata_tail in 7s build + 49s test
+MISSED   crates/rbitcoin-net/src/peer.rs:4611:62: replace & with ^ in serve_getdata_tail in 7s build + 49s test
+MISSED   crates/rbitcoin-net/src/peer.rs:4632:70: replace && with || in serve_getdata_tail in 7s build + 49s test
+MISSED   crates/rbitcoin-net/src/peer.rs:5006:9: replace && with || in on_inv in 7s build + 49s test
+MISSED   crates/rbitcoin-net/src/peer.rs:5101:28: replace || with && in on_inv_block_needs_headers in 7s build + 49s test
+MISSED   crates/rbitcoin-net/src/peer.rs:5283:58: replace && with || in evict_pending_for_room in 7s build + 49s test
+MISSED   crates/rbitcoin-net/src/peer.rs:5283:31: delete ! in evict_pending_for_room in 7s build + 49s test
+MISSED   crates/rbitcoin-net/src/peer.rs:5335:12: delete ! in drop_hashes_until_fit in 7s build + 50s test
+MISSED   crates/rbitcoin-net/src/peer.rs:5389:17: replace && with || in disconnected_pending in 6s build + 49s test
+MISSED   crates/rbitcoin-net/src/peer.rs:5388:20: replace != with == in disconnected_pending in 6s build + 49s test
+MISSED   crates/rbitcoin-net/src/peer.rs:5394:50: replace && with || in disconnected_pending in 6s build + 49s test
+MISSED   crates/rbitcoin-net/src/peer.rs:5394:24: delete ! in disconnected_pending in 6s build + 49s test
+MISSED   crates/rbitcoin-net/src/peer.rs:5394:53: delete ! in disconnected_pending in 7s build + 50s test
+MISSED   crates/rbitcoin-net/src/peer.rs:5491:46: replace && with || in retarget_stored_header_asks in 7s build + 50s test
+MISSED   crates/rbitcoin-net/src/peer.rs:5558:12: delete ! in add_pending_ancestors in 6s build + 49s test
+MISSED   crates/rbitcoin-net/src/peer.rs:5580:57: replace >= with < in pending_root in 6s build + 49s test
+MISSED   crates/rbitcoin-net/src/peer.rs:5641:13: replace || with && in classify_headers in 6s build + 49s test
+MISSED   crates/rbitcoin-net/src/peer.rs:5663:23: replace && with || in classify_headers in 7s build + 49s test
+MISSED   crates/rbitcoin-net/src/peer.rs:5663:62: replace > with >= in classify_headers in 6s build + 49s test
+MISSED   crates/rbitcoin-net/src/peer.rs:5674:52: replace > with < in classify_headers in 6s build + 49s test
+MISSED   crates/rbitcoin-net/src/peer.rs:5695:18: replace < with <= in classify_headers in 7s build + 49s test
+MISSED   crates/rbitcoin-net/src/peer.rs:6025:51: delete ! in ask_other_hb_for_block in 83s build + 48s test
+MISSED   crates/rbitcoin-net/src/peer.rs:6188:29: replace != with == in on_block_unrequested_skip in 7s build + 50s test
+MISSED   crates/rbitcoin-net/src/peer.rs:6190:12: delete ! in on_block_unrequested_skip in 6s build + 49s test
+MISSED   crates/rbitcoin-net/src/peer.rs:6206:49: replace && with || in on_block_unrequested_skip in 6s build + 50s test
+MISSED   crates/rbitcoin-net/src/peer.rs:6206:52: delete ! in on_block_unrequested_skip in 6s build + 50s test
+MISSED   crates/rbitcoin-net/src/peer.rs:6329:50: delete ! in on_cmpctblock in 7s build + 49s test
+MISSED   crates/rbitcoin-net/src/peer.rs:6338:32: delete ! in on_cmpctblock in 7s build + 50s test
+MISSED   crates/rbitcoin-net/src/peer.rs:6341:9: replace && with || in on_cmpctblock in 7s build + 50s test
+MISSED   crates/rbitcoin-net/src/peer.rs:6340:9: replace && with || in on_cmpctblock in 7s build + 50s test
+MISSED   crates/rbitcoin-net/src/peer.rs:6343:55: replace > with == in on_cmpctblock in 7s build + 49s test
+MISSED   crates/rbitcoin-net/src/peer.rs:6343:55: replace > with < in on_cmpctblock in 7s build + 49s test
+MISSED   crates/rbitcoin-net/src/peer.rs:6343:55: replace > with >= in on_cmpctblock in 7s build + 49s test
+MISSED   crates/rbitcoin-net/src/peer.rs:6349:21: replace && with || in on_cmpctblock in 6s build + 49s test
+MISSED   crates/rbitcoin-net/src/peer.rs:6540:9: delete match arm Ok(AcceptOutcome::Accepted{..}) in on_cmpct_got_block in 7s build + 49s test
+MISSED   crates/rbitcoin-net/src/peer.rs:6548:9: delete match arm Ok(_) in on_cmpct_got_block in 7s build + 49s test
+MISSED   crates/rbitcoin-net/src/peer.rs:6551:40: replace match guard !net_error_is_store_not_found(&e) with true in on_cmpct_got_block in 7s build + 49s test
+MISSED   crates/rbitcoin-net/src/peer.rs:6566:16: delete ! in on_cmpct_got_block in 7s build + 49s test
+MISSED   crates/rbitcoin-net/src/peer.rs:6850:16: replace == with != in schedule_orphan_parent_getdata in 7s build + 49s test
+MISSED   crates/rbitcoin-net/src/peer.rs:6853:68: replace == with != in schedule_orphan_parent_getdata in 7s build + 49s test
+MISSED   crates/rbitcoin-net/src/peer.rs:7004:44: replace && with || in on_tx in 7s build + 49s test
+MISSED   crates/rbitcoin-net/src/peer.rs:7183:19: replace match guard hub.tip_hash() == Some(ev.hash) with false in tip_event_for_announce in 7s build + 49s test
+MISSED   crates/rbitcoin-net/src/peer.rs:7677:58: replace + with - in PathWorkMemo::entries in 4s build + 24s test
