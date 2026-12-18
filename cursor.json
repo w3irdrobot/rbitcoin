@@ -1,14 +1,14 @@
 {
   "new_base": "b86a1800e3117db21ef89e518bf66d647907f524",
   "new_skip": 0,
-  "old_index": 12657,
-  "old_name": "crates/rbitcoin-net/src/peer.rs:354:25: replace > with < in decode_queue_over_cap",
+  "old_index": 13257,
+  "old_name": "crates/rbitcoin-net/src/peer.rs:4508:26: replace != with == in on_getheaders",
   "new_cap_used": false,
-  "run_id": "49993728331",
+  "run_id": "50235891990",
   "new_len": 0,
   "old_len": 37032,
   "new_remaining": 0,
-  "old_remaining": 36458,
+  "old_remaining": 36432,
   "completed_new": 0,
-  "completed_old": 574
+  "completed_old": 600
 }
