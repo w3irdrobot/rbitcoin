@@ -4,11 +4,11 @@
   "old_index": 14216,
   "old_name": "crates/rbitcoin-net/src/peers.rs:1237:28: replace > with < in LivePeer::send_over_budget",
   "new_cap_used": false,
-  "run_id": "50450467620",
+  "run_id": "50587062058",
   "new_len": 0,
   "old_len": 37032,
   "new_remaining": 0,
-  "old_remaining": 36512,
+  "old_remaining": 37032,
   "completed_new": 0,
-  "completed_old": 520
+  "completed_old": 0
 }
