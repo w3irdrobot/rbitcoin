@@ -5531,3 +5531,58 @@ MISSED   crates/rbitcoin-net/src/peers.rs:1055:30: replace | with ^ in LivePeer:
 MISSED   crates/rbitcoin-net/src/peers.rs:1144:9: replace LivePeer::last_inv_sequence -> u64 with 1 in 4s build + 21s test
 MISSED   crates/rbitcoin-net/src/peers.rs:1148:9: replace LivePeer::inv_to_send -> u32 with 0 in 4s build + 21s test
 MISSED   crates/rbitcoin-net/src/peers.rs:1148:9: replace LivePeer::inv_to_send -> u32 with 1 in 4s build + 21s test
+# 50587062058 2 b86a1800e3117db21ef89e518bf66d647907f524
+MISSED   crates/rbitcoin-net/src/peers.rs:1376:9: replace LivePeer::note_last_block with () in 73s build + 45s test
+MISSED   crates/rbitcoin-net/src/peers.rs:1389:9: replace LivePeer::note_last_transaction with () in 7s build + 45s test
+MISSED   crates/rbitcoin-net/src/peers.rs:1399:12: delete ! in LivePeer::note_block_inflight in 7s build + 45s test
+MISSED   crates/rbitcoin-net/src/peers.rs:1408:28: replace != with == in LivePeer::clear_block_inflight in 6s build + 45s test
+MISSED   crates/rbitcoin-net/src/peers.rs:1421:9: replace LivePeer::sent_feefilter_sat_kvb -> i64 with -1 in 6s build + 46s test
+MISSED   crates/rbitcoin-net/src/peers.rs:1467:22: replace > with == in LivePeer::claim_hb_body_fanout in 6s build + 45s test
+MISSED   crates/rbitcoin-net/src/peers.rs:1467:22: replace > with < in LivePeer::claim_hb_body_fanout in 6s build + 45s test
+MISSED   crates/rbitcoin-net/src/peers.rs:1467:22: replace > with >= in LivePeer::claim_hb_body_fanout in 6s build + 45s test
+MISSED   crates/rbitcoin-net/src/peers.rs:1507:9: replace LivePeer::age_inv_seen -> (u64, u64) with (0, 0) in 7s build + 45s test
+MISSED   crates/rbitcoin-net/src/peers.rs:1507:9: replace LivePeer::age_inv_seen -> (u64, u64) with (0, 1) in 6s build + 44s test
+MISSED   crates/rbitcoin-net/src/peers.rs:1507:9: replace LivePeer::age_inv_seen -> (u64, u64) with (1, 0) in 6s build + 45s test
+MISSED   crates/rbitcoin-net/src/peers.rs:1507:9: replace LivePeer::age_inv_seen -> (u64, u64) with (1, 1) in 6s build + 45s test
+MISSED   crates/rbitcoin-net/src/peers.rs:1610:27: replace && with || in LivePeer::block_download_owns in 7s build + 45s test
+MISSED   crates/rbitcoin-net/src/peers.rs:1814:9: replace | with ^ in rand_ping_nonce in 6s build + 45s test
+MISSED   crates/rbitcoin-net/src/peers.rs:1821:12: replace == with != in acct_bytes in 6s build + 45s test
+MISSED   crates/rbitcoin-net/src/peers.rs:2116:17: replace >> with << in mix64 in 6s build + 45s test
+MISSED   crates/rbitcoin-net/src/peers.rs:2117:12: replace ^ with | in mix64 in 5s build + 45s test
+MISSED   crates/rbitcoin-net/src/peers.rs:2117:12: replace ^ with & in mix64 in 6s build + 46s test
+MISSED   crates/rbitcoin-net/src/peers.rs:2118:7: replace ^ with | in mix64 in 6s build + 44s test
+MISSED   crates/rbitcoin-net/src/peers.rs:2118:7: replace ^ with & in mix64 in 5s build + 44s test
+MISSED   crates/rbitcoin-net/src/peers.rs:2118:12: replace >> with << in mix64 in 5s build + 44s test
+MISSED   crates/rbitcoin-net/src/peers.rs:2125:7: replace ^= with &= in addr_sample_seed in 6s build + 44s test
+MISSED   crates/rbitcoin-net/src/peers.rs:2136:15: replace ^= with |= in addr_sample_seed in 6s build + 45s test
+MISSED   crates/rbitcoin-net/src/peers.rs:2136:15: replace ^= with &= in addr_sample_seed in 6s build + 44s test
+MISSED   crates/rbitcoin-net/src/peers.rs:2137:15: replace ^= with |= in addr_sample_seed in 5s build + 45s test
+MISSED   crates/rbitcoin-net/src/peers.rs:2137:15: replace ^= with &= in addr_sample_seed in 5s build + 44s test
+MISSED   crates/rbitcoin-net/src/peers.rs:2245:15: replace == with != in <impl Drop for IncompleteInbound>::drop in 6s build + 45s test
+MISSED   crates/rbitcoin-net/src/peers.rs:2489:9: replace PeerHub::is_pruned -> bool with false in 6s build + 44s test
+MISSED   crates/rbitcoin-net/src/peers.rs:2647:9: replace PeerHub::addrfetch_learned -> &Notify with Box::leak(Box::new(Default::default())) in 6s build + 45s test
+MISSED   crates/rbitcoin-net/src/peers.rs:2741:41: replace * with + in PeerHub::addr_response_net in 6s build + 44s test
+MISSED   crates/rbitcoin-net/src/peers.rs:2741:41: replace * with / in PeerHub::addr_response_net in 6s build + 45s test
+MISSED   crates/rbitcoin-net/src/peers.rs:2741:36: replace * with + in PeerHub::addr_response_net in 6s build + 45s test
+MISSED   crates/rbitcoin-net/src/peers.rs:2786:43: replace + with * in PeerHub::addr_response_net in 71s build + 44s test
+MISSED   crates/rbitcoin-net/src/peers.rs:2916:26: delete ! in PeerHub::release_cmpct_fill in 7s build + 44s test
+MISSED   crates/rbitcoin-net/src/peers.rs:2936:9: replace PeerHub::is_relay_perm -> bool with false in 6s build + 45s test
+MISSED   crates/rbitcoin-net/src/peers.rs:2964:46: replace || with && in PeerHub::try_start_headers_sync in 6s build + 45s test
+MISSED   crates/rbitcoin-net/src/peers.rs:2970:62: replace < with <= in PeerHub::try_start_headers_sync in 6s build + 45s test
+MISSED   crates/rbitcoin-net/src/peers.rs:2970:67: replace * with + in PeerHub::try_start_headers_sync in 6s build + 46s test
+MISSED   crates/rbitcoin-net/src/peers.rs:3062:42: replace * with + in 6s build + 45s test
+MISSED   crates/rbitcoin-net/src/peers.rs:3062:42: replace * with / in 6s build + 45s test
+MISSED   crates/rbitcoin-net/src/peers.rs:3107:20: replace < with <= in PeerHub::note_rate_strike in 4s build + 20s test
+MISSED   crates/rbitcoin-net/src/peers.rs:3169:9: replace PeerHub::request_all_tx_inv with () in 6s build + 20s test
+MISSED   crates/rbitcoin-net/src/peers.rs:3227:9: replace PeerHub::queue_pings with () in 6s build + 20s test
+MISSED   crates/rbitcoin-net/src/peers.rs:3281:27: delete - in PeerHub::register_connecting_net in 6s build + 20s test
+MISSED   crates/rbitcoin-net/src/peers.rs:3551:56: replace || with && in PeerHub::queue_feefilter_all in 8s build + 21s test
+MISSED   crates/rbitcoin-net/src/peers.rs:3588:9: replace PeerHub::byte_totals -> (u64, u64) with (0, 0) in 5s build + 20s test
+MISSED   crates/rbitcoin-net/src/peers.rs:3588:9: replace PeerHub::byte_totals -> (u64, u64) with (0, 1) in 4s build + 20s test
+MISSED   crates/rbitcoin-net/src/peers.rs:3588:9: replace PeerHub::byte_totals -> (u64, u64) with (1, 0) in 4s build + 20s test
+MISSED   crates/rbitcoin-net/src/peers.rs:3588:9: replace PeerHub::byte_totals -> (u64, u64) with (1, 1) in 4s build + 20s test
+MISSED   crates/rbitcoin-net/src/peers.rs:3803:37: replace == with != in PeerHub::socket_still_current in 4s build + 20s test
+MISSED   crates/rbitcoin-net/src/peers.rs:3838:9: replace PeerHub::trust_peer_label -> Option<String> with None in 4s build + 20s test
+MISSED   crates/rbitcoin-net/src/peers.rs:3838:9: replace PeerHub::trust_peer_label -> Option<String> with Some(String::new()) in 4s build + 20s test
+MISSED   crates/rbitcoin-net/src/peers.rs:3838:9: replace PeerHub::trust_peer_label -> Option<String> with Some("xyzzy".into()) in 4s build + 20s test
+MISSED   crates/rbitcoin-net/src/peers.rs:3895:30: replace && with || in PeerHub::note_default_port in 3s build + 20s test
