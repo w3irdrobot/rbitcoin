@@ -1,14 +1,14 @@
 {
   "new_base": "b86a1800e3117db21ef89e518bf66d647907f524",
   "new_skip": 0,
-  "old_index": 14816,
-  "old_name": "crates/rbitcoin-net/src/peers.rs:3909:9: replace PeerHub::host_dial_target -> Result<DialTarget, String> with Ok(Default::default())",
+  "old_index": 15347,
+  "old_name": "crates/rbitcoin-net/src/socks.rs:11:5: replace install_i2p_dialer with ()",
   "new_cap_used": false,
-  "run_id": "50587062058",
+  "run_id": "50742185564",
   "new_len": 0,
   "old_len": 37032,
   "new_remaining": 0,
-  "old_remaining": 36432,
+  "old_remaining": 36501,
   "completed_new": 0,
-  "completed_old": 600
+  "completed_old": 531
 }
