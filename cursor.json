@@ -1,14 +1,14 @@
 {
   "new_base": "b86a1800e3117db21ef89e518bf66d647907f524",
   "new_skip": 0,
-  "old_index": 15347,
-  "old_name": "crates/rbitcoin-net/src/socks.rs:11:5: replace install_i2p_dialer with ()",
+  "old_index": 15768,
+  "old_name": "crates/rbitcoin-net/src/tx_relay.rs:1913:15: replace && with || in MempoolHub::set_relay_enabled",
   "new_cap_used": false,
   "run_id": "50742185564",
   "new_len": 0,
   "old_len": 37032,
   "new_remaining": 0,
-  "old_remaining": 36501,
+  "old_remaining": 36611,
   "completed_new": 0,
-  "completed_old": 531
+  "completed_old": 421
 }

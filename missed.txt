@@ -5642,3 +5642,41 @@ MISSED   crates/rbitcoin-net/src/service.rs:548:32: delete ! in spawn_inbound_ac
 MISSED   crates/rbitcoin-net/src/service.rs:561:33: delete match arm Ok(Ok(p)) in spawn_inbound_accept in 7s build + 45s test
 MISSED   crates/rbitcoin-net/src/service.rs:644:5: replace default_user_agent -> String with String::new() in 8s build + 20s test
 MISSED   crates/rbitcoin-net/src/service.rs:644:5: replace default_user_agent -> String with "xyzzy".into() in 4s build + 21s test
+# 50742185564 2 b86a1800e3117db21ef89e518bf66d647907f524
+MISSED   crates/rbitcoin-net/src/socks.rs:334:28: replace || with && in greet in 7s build + 52s test
+MISSED   crates/rbitcoin-net/src/socks.rs:343:17: replace || with && in greet in 7s build + 53s test
+MISSED   crates/rbitcoin-net/src/socks.rs:342:17: replace || with && in greet in 7s build + 53s test
+MISSED   crates/rbitcoin-net/src/socks.rs:341:17: replace || with && in greet in 7s build + 53s test
+MISSED   crates/rbitcoin-net/src/socks.rs:341:37: replace > with == in greet in 7s build + 53s test
+MISSED   crates/rbitcoin-net/src/socks.rs:341:37: replace > with >= in greet in 7s build + 53s test
+MISSED   crates/rbitcoin-net/src/socks.rs:343:37: replace > with == in greet in 7s build + 53s test
+MISSED   crates/rbitcoin-net/src/socks.rs:350:28: replace || with && in greet in 7s build + 53s test
+MISSED   crates/rbitcoin-net/src/socks.rs:362:27: replace || with && in greet in 7s build + 53s test
+MISSED   crates/rbitcoin-net/src/socks.rs:386:33: replace || with && in write_connect in 7s build + 53s test
+MISSED   crates/rbitcoin-net/src/socks.rs:386:48: replace > with == in write_connect in 7s build + 53s test
+MISSED   crates/rbitcoin-net/src/socks.rs:386:48: replace > with >= in write_connect in 7s build + 53s test
+MISSED   crates/rbitcoin-net/src/socks.rs:413:9: delete match arm 4 in read_connect_reply in 8s build + 53s test
+MISSED   crates/rbitcoin-net/src/socks.rs:417:9: delete match arm 3 in read_connect_reply in 8s build + 53s test
+MISSED   crates/rbitcoin-net/src/tip_accept.rs:220:5: replace lane_test_gate_enabled -> bool with true in 105s build + 53s test
+MISSED   crates/rbitcoin-net/src/tip_accept.rs:280:22: delete ! in lane_send_guard in 7s build + 53s test
+MISSED   crates/rbitcoin-net/src/tip_accept.rs:322:5: replace lane_exclusive_notify -> &'static tokio::sync::Notify with Box::leak(Box::new(Default::default())) in 8s build + 53s test
+MISSED   crates/rbitcoin-net/src/tip_accept.rs:423:11: delete ! in hold_lane_mutex_for_tests in 8s build + 53s test
+MISSED   crates/rbitcoin-net/src/tip_accept.rs:556:10: replace == with != in release_lane_hold in 6s build + 53s test
+MISSED   crates/rbitcoin-net/src/tip_accept.rs:704:47: replace || with && in wait_park_gate in 7s build + 53s test
+MISSED   crates/rbitcoin-net/src/tip_accept.rs:709:43: replace || with && in wait_park_gate in 7s build + 53s test
+MISSED   crates/rbitcoin-net/src/tip_accept.rs:713:8: delete ! in wait_park_gate in 7s build + 53s test
+MISSED   crates/rbitcoin-net/src/tip_accept.rs:714:47: replace || with && in wait_park_gate in 7s build + 53s test
+MISSED   crates/rbitcoin-net/src/tx_relay.rs:144:9: replace <impl Drop for PromoteDepth>::drop with () in 7s build + 52s test
+MISSED   crates/rbitcoin-net/src/tx_relay.rs:151:5: replace reset_promote_depth with () in 10s build + 52s test
+MISSED   crates/rbitcoin-net/src/tx_relay.rs:158:5: replace promote_depth_max -> u32 with 1 in 10s build + 53s test
+MISSED   crates/rbitcoin-net/src/tx_relay.rs:426:20: replace & with | in tx_has_bip68_time_lock in 7s build + 54s test
+MISSED   crates/rbitcoin-net/src/tx_relay.rs:426:20: replace & with ^ in tx_has_bip68_time_lock in 7s build + 54s test
+MISSED   crates/rbitcoin-net/src/tx_relay.rs:470:13: delete match arm 1 in QueryUtxoProvider<'a>::coinbase_flag in 7s build + 52s test
+MISSED   crates/rbitcoin-net/src/tx_relay.rs:471:13: delete match arm 2 in QueryUtxoProvider<'a>::coinbase_flag in 6s build + 53s test
+MISSED   crates/rbitcoin-net/src/tx_relay.rs:655:45: replace || with && in is_hard_recent_reject in 6s build + 53s test
+MISSED   crates/rbitcoin-net/src/tx_relay.rs:1339:22: replace != with == in <impl Drop for TemplateHold<'_>>::drop in 7s build + 53s test
+MISSED   crates/rbitcoin-net/src/tx_relay.rs:1802:14: replace > with == in MempoolHub::note_getdata_tx in 4s build + 26s test
+MISSED   crates/rbitcoin-net/src/tx_relay.rs:1894:9: replace MempoolHub::compact -> Result<(u32, usize), String> with Ok((0, 0)) in 9s build + 25s test
+MISSED   crates/rbitcoin-net/src/tx_relay.rs:1894:9: replace MempoolHub::compact -> Result<(u32, usize), String> with Ok((0, 1)) in 4s build + 25s test
+MISSED   crates/rbitcoin-net/src/tx_relay.rs:1894:9: replace MempoolHub::compact -> Result<(u32, usize), String> with Ok((1, 0)) in 4s build + 26s test
+MISSED   crates/rbitcoin-net/src/tx_relay.rs:1894:9: replace MempoolHub::compact -> Result<(u32, usize), String> with Ok((1, 1)) in 4s build + 26s test
