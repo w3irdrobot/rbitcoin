@@ -1,14 +1,14 @@
 {
   "new_base": "b86a1800e3117db21ef89e518bf66d647907f524",
   "new_skip": 0,
-  "old_index": 17409,
-  "old_name": "crates/rbitcoin-node/src/config.rs:936:40: replace == with != in NodeConfig::validate_v1_bind",
+  "old_index": 18652,
+  "old_name": "crates/rbitcoin-primitives/src/median_time.rs:18:9: replace MedianWindow<'a>::at_least_eleven -> Option<Self> with None",
   "new_cap_used": false,
-  "run_id": "50996186148",
+  "run_id": "51267015711",
   "new_len": 0,
   "old_len": 37032,
   "new_remaining": 0,
-  "old_remaining": 36309,
+  "old_remaining": 35789,
   "completed_new": 0,
-  "completed_old": 723
+  "completed_old": 1243
 }
