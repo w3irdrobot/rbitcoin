@@ -1,14 +1,14 @@
 {
   "new_base": "b86a1800e3117db21ef89e518bf66d647907f524",
   "new_skip": 0,
-  "old_index": 31497,
-  "old_name": "crates/rbitcoin-store/src/scripthash_materialize.rs:1190:5: replace send_keys_spill -> Result<(), StoreError> with Ok(())",
+  "old_index": 32299,
+  "old_name": "crates/rbitcoin-store/src/segmented_head.rs:1150:5: replace is_index_open_refuse -> bool with true",
   "new_cap_used": false,
-  "run_id": "53108141845",
+  "run_id": "53264525817",
   "new_len": 0,
   "old_len": 37032,
   "new_remaining": 0,
-  "old_remaining": 36444,
+  "old_remaining": 36230,
   "completed_new": 0,
-  "completed_old": 588
+  "completed_old": 802
 }
